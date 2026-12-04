@@ -20,4 +20,4 @@ Click **[here](https://josephpri.github.io/Tower-Defense/)** to play it in the b
 - **Scalable classes:** mobs, towers, bullets and UI screens are each separate, so new features can be added without rewriting the game.
 
 > ## Web version
-> Processing runs on Java, so it can't run in a browser. I used Claude to port it to [p5.js](https://p5js.org/), which is the JavaScript version of Processing, allowing it to be playable in the browser. The `.pde` files are the original source.
+> Processing runs on Java, so it can't run in a browser. I used Claude to port it to [p5.js](https://p5js.org/), which is the JavaScript version of Processing, allowing it to be playable in a browser. The `.pde` files are the original source.
