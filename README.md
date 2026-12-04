@@ -1,6 +1,6 @@
 # Fox Defence
 
-A tower defense game programmed in Processing, loosely based on Ninja Kiwi's Bloons TD.
+Tower defense game programmed in Processing, loosely based on Ninja Kiwi's Bloons TD.
 
 Click **[here](https://josephpri.github.io/Fox-Defense/)** to play it in the browser (via GitHub Pages).
 
