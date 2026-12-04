@@ -2,7 +2,7 @@
 
 A tower defense game programmed in Processing, loosely based on Ninja Kiwi's Bloons TD.
 
-Click **[here](https://josephpri.github.io/Tower-Defense/)** to play it in the browser (via GitHub Pages).
+Click **[here](https://josephpri.github.io/Fox-Tower-Defense/)** to play it in the browser (via GitHub Pages).
 
 <p align="center">
   <img src="docs/screenshots/gameplay.gif" alt="Gameplay" width="600">
